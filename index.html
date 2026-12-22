@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b35">
+  <title>Viking CRTW | Cirebon Timur Wani</title>
+  <meta name="description" content="Website resmi Viking Cirebon Timur Wani. Satu tribun, satu suara, satu kebanggaan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><div class="container topline-inner"><span>VIKING CIREBON TIMUR WANI</span><span>EST. 01 NOVEMBER 2015</span></div></div>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home"><img src="assets/logo.png" alt="Logo Viking CRTW" onerror="this.style.display='none'"><span><b>VIKING</b><small>CRTW</small></span></a>
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <a href="#home">Beranda</a><a href="#profil">Profil</a><a href="#jadwal">Jadwal</a><a href="#agenda">Agenda</a><a href="#berita">Berita</a><a href="#galeri">Galeri</a><a href="#pengurus">Pengurus</a>
+      </nav>
+      <a class="nav-cta" href="#gabung">GABUNG</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">PERSAUDARAAN • LOYALITAS • KEBANGGAAN</p>
+        <h1>CIREBON TIMUR<br><em>WANI!</em></h1>
+        <p class="hero-copy">Satu identitas, satu kebanggaan. Terus berdiri bersama Persib dan menjaga persaudaraan Viking Cirebon Timur.</p>
+        <div class="hero-actions"><a class="btn btn-blue" href="#profil">KENALI KAMI</a><a class="btn btn-outline" href="#jadwal">LIHAT JADWAL</a></div>
+      </div>
+      <div class="hero-stamp"><span>VIKING</span><b>CRTW</b><small>EST. 2015</small></div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>2015</strong><span>TAHUN BERDIRI</span></div>
+        <div><strong>CRTW</strong><span>CIREBON TIMUR WANI</span></div>
+        <div><strong>ONE</strong><span>FAMILY • ONE PRIDE</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="profil">
+      <div class="container split">
+        <div class="section-heading"><p class="eyebrow">TENTANG KAMI</p><h2>BUKAN SEKADAR<br><em>SEBUAH NAMA.</em></h2></div>
+        <div class="section-copy"><p>Viking Cirebon Timur Wani merupakan bagian dari keluarga besar pendukung Persib Bandung yang tumbuh dari semangat kebersamaan, loyalitas, dan kecintaan terhadap Maung Bandung.</p><p>Sejak berdiri pada 1 November 2015, Viking CRTW menjadi ruang untuk mempererat persaudaraan dan menjaga semangat dukungan, baik di tribun maupun di luar stadion.</p><a class="text-link" href="#gabung">JADI BAGIAN DARI KAMI <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="match-section" id="jadwal">
+      <div class="container">
+        <div class="section-top"><div><p class="eyebrow">MATCHDAY CENTER</p><h2>JADWAL <em>PERSIB</em></h2></div><a class="text-link" href="https://www.flashscore.com/team/persib-bandung/KpBjbPK1/" target="_blank" rel="noopener">SUMBER FLASHscore ↗</a></div>
+        <div class="match-card">
+          <div class="match-label"><span class="live-dot"></span> PERTANDINGAN BERIKUTNYA</div>
+          <div class="match-main">
+            <div class="team"><div class="team-mark">P</div><b>PERSIB</b></div>
+            <div class="match-info"><strong id="match-date">JADWAL DIPERBARUI DI FLASHSCORE</strong><span id="match-time">Lihat jadwal terbaru melalui sumber resmi</span><small id="match-competition">SEMUA KOMPETISI</small></div>
+            <div class="team"><div class="team-mark opponent">VS</div><b>LAWAN</b></div>
+          </div>
+          <div class="match-bottom"><span id="match-status">JADWAL TERBARU</span><a class="btn btn-blue" href="https://www.flashscore.com/team/persib-bandung/KpBjbPK1/" target="_blank" rel="noopener">LIHAT JADWAL & SKOR</a></div>
+        </div>
+        <p class="fineprint">Catatan: Flashscore belum menyediakan API publik resmi. Tautan ini membuka data jadwal dan skor Flashscore. Tampilan skor otomatis di website memerlukan sumber data/API tambahan atau integrasi resmi.</p>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="agenda">
+      <div class="container">
+        <div class="section-top"><div><p class="eyebrow">KEGIATAN KOMUNITAS</p><h2>AGENDA <em>CRTW</em></h2></div></div>
+        <div class="event-card"><div class="event-date"><b>01</b><span>NOV</span></div><div><p class="eyebrow">AGENDA KOMUNITAS</p><h3>ANNIVERSARY VIKING CRTW</h3><p>Informasi kegiatan dan tiket akan diumumkan melalui kanal resmi Viking CRTW.</p></div><span class="event-tag">INFO MENYUSUL</span></div>
+        <div class="event-ticket" id="event-ticket" hidden><a class="btn btn-blue" id="event-ticket-link" href="#" target="_blank" rel="noopener">BELI TIKET ACARA</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="berita">
+      <div class="container">
+        <div class="section-top"><div><p class="eyebrow">KABAR KOMUNITAS</p><h2>BERITA <em>TERKINI</em></h2></div></div>
+        <div class="news-grid">
+          <article class="news-card"><div class="news-image image-one"></div><p class="eyebrow">VIKING CRTW</p><h3>Menjaga Persaudaraan, Merawat Kebanggaan</h3><p>Ruang kebersamaan untuk seluruh anggota Viking Cirebon Timur Wani.</p></article>
+          <article class="news-card"><div class="news-image image-two"></div><p class="eyebrow">PERSIB</p><h3>Terus Berdiri Mendukung Maung Bandung</h3><p>Dukungan dan loyalitas menjadi bagian dari perjalanan kami.</p></article>
+          <article class="news-card"><div class="news-image image-three"></div><p class="eyebrow">KEGIATAN</p><h3>Ikuti Informasi Agenda Komunitas</h3><p>Pantau kanal media sosial resmi untuk kabar terbaru.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galeri">
+      <div class="container">
+        <div class="section-top"><div><p class="eyebrow">CERITA DALAM GAMBAR</p><h2>GALERI <em>KAMI</em></h2></div></div>
+        <div class="gallery-grid">
+          <img src="assets/dokumentasi-1.jpg" alt="Dokumentasi Viking CRTW 1"><img src="assets/dokumentasi-2.jpg" alt="Dokumentasi Viking CRTW 2"><img src="assets/dokumentasi-3.jpg" alt="Dokumentasi Viking CRTW 3"><img src="assets/dokumentasi-4.jpg" alt="Dokumentasi Viking CRTW 4"><img src="assets/dokumentasi-5.jpg" alt="Dokumentasi Viking CRTW 5"><img src="assets/dokumentasi-6.jpg" alt="Dokumentasi Viking CRTW 6">
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="pengurus">
+      <div class="container split">
+        <div><p class="eyebrow">STRUKTUR KOMUNITAS</p><h2>BERSAMA<br><em>BERGERAK.</em></h2><p class="section-copy">Komunitas dibangun dari kontribusi dan tanggung jawab bersama.</p></div>
+        <div class="org-list"><div><span>KETUA</span><b>Pengurus Viking CRTW</b></div><div><span>WAKIL KETUA</span><b>Pengurus Viking CRTW</b></div><div><span>DIVISI MEDIA</span><b>Media Viking CRTW</b></div><div><span>DIVISI ACARA</span><b>Acara Viking CRTW</b></div><div><span>KOORDINATOR LAPANGAN</span><b>Korlap Viking CRTW</b></div></div>
+      </div>
+    </section>
+
+    <section class="join-section" id="gabung"><div class="container join-inner"><p class="eyebrow">SATU TRIBUN • SATU SUARA</p><h2>JADILAH BAGIAN<br>DARI <em>VIKING CRTW.</em></h2><p>Persaudaraan tumbuh ketika kita berdiri bersama.</p><a class="btn btn-light" href="https://wa.me/6283147498279?text=Halo%20Pengurus%20Viking%20CRTW%2C%20saya%20ingin%20bergabung." target="_blank" rel="noopener">JOIN VIKING CRTW ↗</a><small>Pastikan nomor WhatsApp pengurus sudah benar sebelum website dipublikasikan.</small></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div class="brand footer-brand"><img src="assets/logo.png" alt=""><span><b>VIKING</b><small>CRTW</small></span></div><p>Cirebon Timur Wani • Berdiri sejak 1 November 2015</p><div class="social"><a href="https://www.instagram.com/vikingcrtw33/" target="_blank" rel="noopener">INSTAGRAM</a><a href="https://www.tiktok.com/@vikingcrtw33" target="_blank" rel="noopener">TIKTOK</a><a href="https://www.flashscore.com/team/persib-bandung/KpBjbPK1/" target="_blank" rel="noopener">FLASHSCORE</a></div><small>© <span id="year"></span> Viking CRTW. All rights reserved.</small></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
